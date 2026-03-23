@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Celulares</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; }
+    header { background: #0a74da; color: white; padding: 15px; text-align: center; }
+    nav { background: #333; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    .container { padding: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card { background: white; padding: 15px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center; transition: transform 0.2s; }
+    .card:hover { transform: scale(1.03); }
+    .card img { max-width: 100%; height: 150px; object-fit: cover; }
+    .price { color: green; font-size: 18px; font-weight: bold; }
+    .btn-wsp {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #25D366;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .btn-wsp:hover { background: #1ebe5d; }
+    .float-wsp {
+      position: fixed; bottom: 20px; right: 20px;
+      background: #25D366; color: white;
+      padding: 15px; border-radius: 50%;
+      text-decoration: none; font-size: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    footer { background: #222; color: white; text-align: center; padding: 15px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Tienda de Celulares</h1>
+  <p>Venta y Reparaciones e Importaciones</p>
+  </p>En caso de no tener Stock disponible, realizamos el pedido, tiene un tiempo de espera de 12 dias.</p>
+</header>
+
+<nav>
+  <a href="#productos">Productos</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<div class="container" id="productos">
+  <h2>Celulares en Venta</h2>
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="Celular">
+      <h3>iPhone 14</h3>
+      <p class="price">Gs. 2.000.000</p>
+      <a class="btn-wsp" href="https://wa.me/595993075779?text=Hola,%20quiero%20comprar%20el%20iPhone%2014" target="_blank">Comprar por WhatsApp</a>
+    </div>
+
+    <div class="card">
+      <img src="iphone16.png" alt="iPhone 16">
+      <h3>iPhone 16</h3>
+      <p class="price">Gs. 4.000.000</p>
+      <a class="btn-wsp" href="https://wa.me/595993075779?text=Hola,%20quiero%20comprar%20el%20iPhone%2016" target="_blank">Comprar por WhatsApp</a>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="Celular">
+      <h3>Samsung Galaxy S22</h3>
+      <p class="price">Gs. 1.400.000</p>
+      <a class="btn-wsp" href="https://wa.me/595993075779?text=Hola,%20quiero%20comprar%20el%20Samsung%20Galaxy%20S22" target="_blank">Comprar por WhatsApp</a>
+    </div>
+
+  </div>
+</div>
+
+<div class="container" id="servicios">
+  <h2>Servicios de Reparación</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Cambio de Pantalla</h3>
+      <p class="price">Desde Gs. 250.000</p>
+      <p>Precios variados dependiendo del modelo de tu celular.</p>
+      <a class="btn-wsp" href="https://wa.me/595993075779?text=Hola,%20quiero%20presupuestar%20un%20cambio%20de%20pantalla" target="_blank">Presupuestar por WhatsApp</a>
+    </div>
+
+    <div class="card">
+      <h3>Cambio de Batería</h3>
+      <p class="price">Desde Gs. 150.000</p>
+      <p>Precios variados dependiendo del modelo de tu celular.</p>
+      <a class="btn-wsp" href="https://wa.me/595993075779?text=Hola,%20quiero%20presupuestar%20un%20cambio%20de%20bater%C3%ADa" target="_blank">Presupuestar por WhatsApp</a>
+    </div>
+
+    <div class="card">
+      <h3>Reparación de Placa Madre</h3>
+      <p class="price">Desde Gs. 300.000</p>
+      <p>Precios variados dependiendo del modelo de tu celular.</p>
+      <a class="btn-wsp" href="https://wa.me/595993075779?text=Hola,%20quiero%20presupuestar%20una%20reparaci%C3%B3n%20de%20placa%20madre" target="_blank">Presupuestar por WhatsApp</a>
+    </div>
+
+    <div class="card">
+      <h3>Mantenimiento de PC y Notebook</h3>
+      <p class="price">Desde Gs. 130.000</p>
+      <p>Varía dependiendo si es PC o Notebook.</p>
+      <a class="btn-wsp" href="https://wa.me/595993075779?text=Hola,%20quiero%20presupuestar%20mantenimiento%20de%20PC%20o%20Notebook" target="_blank">Presupuestar por WhatsApp</a>
+    </div>
+
+  </div>
+</div>
+
+<div class="container" id="contacto">
+  <h2>Contacto</h2>
+  <p>WhatsApp: +595 993 075 779</p>
+  <p>Dirección: Asunción, Paraguay</p>
+    </div>
+
+<footer>
+  <p>&copy; 2026 Mi Tienda de Celulares</p>
+</footer>
+
+<!-- Botón flotante WhatsApp -->
+<a class="float-wsp" href="https://wa.me/595993075779?text=Hola,%20quiero%20informaci%C3%B3n" target="_blank">💬</a>
+
+</body>
+</html>
